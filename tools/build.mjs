@@ -42,7 +42,7 @@ ${f.what} This guide says what **${f.product}**, is planned to do on each comput
 
 ${f.preview}
 
-More about Luca: [onluca.ai](https://onluca.ai).
+To press and compare: [the guide for the Mac](https://onluca.ai/which-mac/) and [the guide for the PC](https://onluca.ai/pc/which-pc/) on onluca.ai show the same tables.
 
 ## How this guide is made
 
