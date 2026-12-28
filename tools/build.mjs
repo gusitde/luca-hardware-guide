@@ -19,6 +19,9 @@ const more = (title, body) => `<details>\n<summary><b>${title}</b></summary>\n\n
 const sizeOf = (gb) => f.mac.sizes.find((s) => s.gb === gb);
 const cardOf = (gb) => f.pc.cards.filter((c) => c.gb <= gb).at(-1);
 const bare = (c) => c.name.replace(/ \d+ GB$/, '');
+// The signs of the tables that compare (the owner, 28 December 2026: all memory sizes of a Mac side by side, a check or a cross for each thing).
+const sign = (name, says, words = '') => `![${says}](../icons/${name}.svg)${words ? `<br>${words}` : ''}`;
+const compare = (heads, rows) => [heads, heads.map((_, i) => (i ? ':---:' : ':---')), ...rows].map((r) => `| ${r.join(' | ')} |`).join('\n');
 
 const INDEPENDENT = 'Luca is an independent product of Gus IT LLC. It is not affiliated with, endorsed by or sponsored by any of the companies whose products are named here.';
 const MARKS = {
@@ -51,10 +54,30 @@ ${fine('makers', 'mac', 'pc')}
 `;
 
 const named = (x) => `${x.name}${x.long ? ` (long ones from ${x.long} GB)` : ''}`;
-const COLS = [['8 GB', 8], ['16 to 24 GB', 16], ['32 and 36 GB', 32], ['48 GB', 48], ['64 to 512 GB', 64]];
-function macFeatures() {
-  const cell = (x, gb) => (x.gb > gb ? '-' : x.tested && gb === f.mac.tested_on.gb ? 'Tested*' : 'Planned');
-  return table(['What you want to do', ...COLS.map(([t]) => t)], [...f.mac.features.map((x) => [named(x), ...COLS.map(([, gb]) => cell(x, gb))]), ...own.features.map((x) => [x.name, ...COLS.map(() => 'Planned')])]);
+const title = (m) => `${m.name}${m.id === 'older' ? ' ' : ' with '}${m.chip}`;
+// Macs that are sold with the same memory sizes share a table. The one Mac that was measured has its own, for its signs "tested".
+const OLDER = [[8], [16, 18, 24], [32, 36], [48], [64, 96, 128]];
+const label = (l) => (l.length === 1 ? `${l[0]} GB` : l.length === 2 ? `${l[0]} and ${l[1]} GB` : l[0] < 64 ? `${l[0]} to ${l.at(-1)} GB` : `${l[0]} GB and more`);
+function groups() {
+  const all = new Map(), id = f.mac.tested_on.id;
+  for (const m of p.macs) {
+    const key = `${m.memory_gb.join(' ')}${m.id === id ? ' tested' : ''}`;
+    all.set(key, [...(all.get(key) || []), m]);
+  }
+  return [...all.values()].map((macs) => ({ macs, tested: macs[0].id === id, cols: macs[0].memory_gb.map((gb) => [gb]) })).concat({ macs: [f.mac.older], tested: false, cols: OLDER });
+}
+function macCell(x, gb, tested) {
+  if (x.gb > gb) return sign('no', 'no');
+  const voice = f.mac.features.find((y) => y.id === 'voice').gb, here = tested && x.tested && gb === f.mac.tested_on.gb;
+  const words = x.id === 'film' ? (gb < voice ? 'written sentences' : 'with a voice') : x.long ? (gb < x.long ? 'shorter texts' : 'long texts') : '';
+  return here ? sign('tested', 'tested', [words, 'tested'].filter(Boolean).join(', ')) : sign('planned', 'planned', words);
+}
+function macTables() {
+  const lucas = (l) => [...new Set(l.map((gb) => sizeOf(gb).luca))].filter(Boolean).join(', ') || 'no Luca model';
+  const one = (g) => `### ${and(g.macs.map(title))}\n\n${compare(['What you want to do', ...g.cols.map((l) => `${label(l)}<br>${lucas(l)}`)], [
+    ...f.mac.features.map((x) => [x.name, ...g.cols.map(([gb]) => macCell(x, gb, g.tested))]),
+    ...own.features.map((x) => [`${x.name}<br><sub>${x.by === 'macos' ? '' : 'with Apple Intelligence, '}${x.os}</sub>`, ...g.cols.map(() => sign('planned', 'planned'))])])}`;
+  return groups().map(one).join('\n\n');
 }
 function macAdvice() {
   const sold = (gb) => and([...new Set(p.macs.filter((m) => m.memory_gb.includes(gb)).map((m) => m.family))]);
@@ -86,9 +109,13 @@ ${f.what} ${f.mac.which} ${f.mac.intel} ${f.mac.from}. ${f.preview}
 
 ## If you buy this Mac, this is what is planned for you
 
-${table(['Mac', 'Chip', 'Memory', 'Planned for it'], p.macs.flatMap((m) => m.memory_gb.map((gb, i) => [i ? '' : `**${m.name}**`, i ? '' : m.chip, `${gb} GB`, sizeOf(gb).short])))}
+Find your Mac. All its memory sizes stand side by side.
 
-**An older Mac with an Apple chip?** Go by its memory. ${f.mac.older.note}
+${sign('planned', 'check')} planned &nbsp; ${sign('tested', 'filled check')} tested on this very Mac &nbsp; ${sign('no', 'cross')} not with this memory
+
+${macTables()}
+
+${f.mac.older.note}
 
 ## Which one should I take?
 
@@ -106,11 +133,7 @@ ${f.mac.model}
 
 ${table(['Memory', 'Good to know'], f.mac.sizes.map((s) => [`**${s.gb} GB**`, s.say]))}
 
-${macFeatures()}
-
-\\* Tested on one computer: the ${f.mac.tested_on.name}. On other Macs with 48 GB it is planned.
-
-- **Tested**: ${f.marks.tested}
+- **Tested**: ${f.marks.tested} So far that is one Mac: the ${f.mac.tested_on.name}.
 - **Planned**: ${f.marks.planned.mac}
 
 ${f.mac.price}
@@ -127,19 +150,32 @@ ${fine('makers', 'mac')}
 `;
 
 const byMemory = (list) => [...list].sort((a, b) => b.memory_gb - a.memory_gb);
-const cards = (list) => table(['Card', 'Memory', 'What is planned with it'], byMemory(list).map((c) => [`**${bare(c)}**`, `${c.memory_gb} GB`, cardOf(c.memory_gb).say]));
+const KINDS = [['No card, or<br>under 16 GB', 0], ['Card with<br>16 to 24 GB', 16], ['Card with<br>32 GB', 32]];
+const adds = () => [...new Set(f.pc.cards.flatMap((c) => c.adds))];
+function pcTable() {
+  const luca = (gb) => (cardOf(gb).luca ? `${cardOf(gb).luca}, later` : 'no Luca model');
+  const words = (x) => (x.ram > 8 ? `<br><sub>with ${x.ram} GB of memory in the PC${x.later ? `, ${x.later}` : ''}</sub>` : '');
+  return compare(['What you want to do', ...KINDS.map(([t, gb]) => `${t}<br>${luca(gb)}`)], [
+    ...f.pc.features.map((x) => [`${x.name}${words(x)}`, ...KINDS.map(() => sign('planned', 'planned'))]),
+    ...adds().map((a) => [`${a}<br><sub>later, it has no day yet</sub>`, ...KINDS.map(([, gb]) => (cardOf(gb).adds.includes(a) ? sign('planned', 'planned', 'later') : sign('no', 'no')))])]);
+}
+const cards = (list) => compare(['Card', 'Memory', 'Luca works on this PC', 'A later version uses the card'], byMemory(list).map((c) => {
+  const row = cardOf(c.memory_gb);
+  return [`**${bare(c)}**`, `${c.memory_gb} GB`, sign('planned', 'planned'), row.luca ? sign('planned', 'planned', row.luca) : sign('no', 'no')];
+}));
 function cardTech(list) {
   const speed = (c) => (c.bandwidth_gb_s ? `${num(c.bandwidth_gb_s)} GB a second${c.bandwidth_source ? ` ([source](${c.bandwidth_source}))` : ''}` : 'not stated by the maker');
   return table(['Card', 'Memory', 'Speed of its memory', 'Family', 'Planned Luca size', 'Source'], byMemory(list).map((c) => [bare(c), `${c.memory_gb} GB ${c.memory_type || ''}`.trim(), speed(c), c.generation, cardOf(c.memory_gb).luca || 'none', `[maker](${c.source})`]));
 }
-const pcFeature = (x) => [x.name, `from ${x.ram} GB`, `Planned${x.later ? `, ${x.later}` : ''}`];
 const pc = () => `# What can your PC do with Luca?
 
 ${f.what} ${f.pc.which} ${f.pc.from}. ${f.preview}
 
-## What is planned for every PC, with or without a graphics card
+## What is planned for your PC, with and without a graphics card
 
-${table(['What you want to do', 'Memory in the PC', 'State'], f.pc.features.map(pcFeature))}
+${sign('planned', 'check')} planned &nbsp; ${sign('no', 'cross')} not with this card
+
+${pcTable()}
 
 - **Planned**: ${f.marks.planned.pc}
 
@@ -164,10 +200,6 @@ ${cards(p.nvidia)}
 ${cards(p.amd)}
 
 **Another card?** Go by its memory: ${f.pc.cards.map((c, i) => `${['under 16 GB', '16 to 24 GB', '32 GB or more'][i]}, ${c.luca ? `${c.luca} is planned` : 'Luca works but does not use the card'}`).join('; ')}.
-
-## What a card adds
-
-${table(['Card with', 'Luca size', 'What it adds later'], f.pc.cards.map((c, i) => [['under 16 GB', '16 to 24 GB', '32 GB'][i], c.luca || 'none', c.adds.join('; ') || 'nothing']))}
 
 ${more('See more: the technical tables', `Mainstream cards for desktop PCs with more than 8 GB of memory, the present and the earlier generation.\n\n${cardTech(p.nvidia)}\n\n${cardTech(p.amd)}\n\n${table(['What you want to do', 'Part of Luca', 'What it needs'], f.pc.features.map((x) => [x.name, x.part, x.needs]))}`)}
 

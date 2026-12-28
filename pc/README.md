@@ -2,17 +2,20 @@
 
 Luca is an add-on for VS Code, the free editor from Microsoft. It works beside Claude Code, the AI helper from Anthropic. Luca needs Windows 11 and an Intel or AMD processor. Public preview planned for March 2, 2027. The preview is not out yet. It may have faults, and not every feature is there from the first day.
 
-## What is planned for every PC, with or without a graphics card
+## What is planned for your PC, with and without a graphics card
 
-| What you want to do | Memory in the PC | State |
-| --- | --- | --- |
-| See how much of your Claude plan is left | from 8 GB | Planned |
-| Find things in your own files by their words | from 8 GB | Planned |
-| Keep your AI helper on one task until it is really done | from 8 GB | Planned |
-| Keep your files encrypted in one library | from 8 GB | Planned |
-| Follow step-by-step guides together with your AI helper | from 8 GB | Planned |
-| Find things by what they mean, not only by the word | from 16 GB | Planned |
-| Get a short version of one text, up to four pages | from 16 GB | Planned, in an update after the first version |
+![check](../icons/planned.svg) planned &nbsp; ![cross](../icons/no.svg) not with this card
+
+| What you want to do | No card, or<br>under 16 GB<br>no Luca model | Card with<br>16 to 24 GB<br>Luca 16, later | Card with<br>32 GB<br>Luca 32, later |
+| :--- | :---: | :---: | :---: |
+| See how much of your Claude plan is left | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Find things in your own files by their words | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep your AI helper on one task until it is really done | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep your files encrypted in one library | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Follow step-by-step guides together with your AI helper | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Find things by what they mean, not only by the word<br><sub>with 16 GB of memory in the PC</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Get a short version of one text, up to four pages<br><sub>with 16 GB of memory in the PC, in an update after the first version</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Ask questions about your text files, answered on your own card<br><sub>later, it has no day yet</sub> | ![no](../icons/no.svg) | ![planned](../icons/planned.svg)<br>later | ![planned](../icons/planned.svg)<br>later |
 
 - **Planned**: It is in the plan, and it opens only after it has passed its own test on a real PC. Plans can change.
 
@@ -26,54 +29,46 @@ Every feature is free to start. In the first version for the PC there is nothing
 
 ## If you have this card, or buy it, this is what is planned for you
 
-A later version is planned to use the graphics card, with a Luca model: an AI that runs on your PC itself. It has no day yet, and we have not tested any card.
+A later version is planned to use the graphics card, with a Luca model: an AI that runs on your PC itself. Luca 16 and Luca 32 are its sizes. It has no day yet, and we have not tested any card.
 
 These are cards for desktop PCs, the present and the earlier generation. In a laptop a card of the same name often has less memory: go by the memory that Windows shows.
 
 ### NVIDIA
 
-| Card | Memory | What is planned with it |
-| --- | --- | --- |
-| **GeForce RTX 5090** | 32 GB | Luca works on this PC. A later version is planned to use this card, with Luca 32. |
-| **GeForce RTX 4090** | 24 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **GeForce RTX 5080** | 16 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **GeForce RTX 5070 Ti** | 16 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **GeForce RTX 5060 Ti** | 16 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **GeForce RTX 4080 SUPER** | 16 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **GeForce RTX 4080** | 16 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **GeForce RTX 4070 Ti SUPER** | 16 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **GeForce RTX 4060 Ti** | 16 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **GeForce RTX 5070** | 12 GB | Luca works on this PC, but it does not use this card. A Luca model needs a card with 16 GB or more. |
-| **GeForce RTX 4070 Ti** | 12 GB | Luca works on this PC, but it does not use this card. A Luca model needs a card with 16 GB or more. |
-| **GeForce RTX 4070 SUPER** | 12 GB | Luca works on this PC, but it does not use this card. A Luca model needs a card with 16 GB or more. |
-| **GeForce RTX 4070** | 12 GB | Luca works on this PC, but it does not use this card. A Luca model needs a card with 16 GB or more. |
+| Card | Memory | Luca works on this PC | A later version uses the card |
+| :--- | :---: | :---: | :---: |
+| **GeForce RTX 5090** | 32 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 32 |
+| **GeForce RTX 4090** | 24 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **GeForce RTX 5080** | 16 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **GeForce RTX 5070 Ti** | 16 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **GeForce RTX 5060 Ti** | 16 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **GeForce RTX 4080 SUPER** | 16 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **GeForce RTX 4080** | 16 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **GeForce RTX 4070 Ti SUPER** | 16 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **GeForce RTX 4060 Ti** | 16 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **GeForce RTX 5070** | 12 GB | ![planned](../icons/planned.svg) | ![no](../icons/no.svg) |
+| **GeForce RTX 4070 Ti** | 12 GB | ![planned](../icons/planned.svg) | ![no](../icons/no.svg) |
+| **GeForce RTX 4070 SUPER** | 12 GB | ![planned](../icons/planned.svg) | ![no](../icons/no.svg) |
+| **GeForce RTX 4070** | 12 GB | ![planned](../icons/planned.svg) | ![no](../icons/no.svg) |
 
 ### AMD
 
-| Card | Memory | What is planned with it |
-| --- | --- | --- |
-| **Radeon RX 7900 XTX** | 24 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **Radeon RX 7900 XT** | 20 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **Radeon RX 9070 XT** | 16 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **Radeon RX 9070** | 16 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **Radeon RX 9060 XT** | 16 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **Radeon RX 9060 XT LP** | 16 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **Radeon RX 7900 GRE** | 16 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **Radeon RX 7800 XT** | 16 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **Radeon RX 7700** | 16 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **Radeon RX 7600 XT** | 16 GB | Luca works on this PC. A later version is planned to use this card, with Luca 16. |
-| **Radeon RX 9070 GRE** | 12 GB | Luca works on this PC, but it does not use this card. A Luca model needs a card with 16 GB or more. |
-| **Radeon RX 7700 XT** | 12 GB | Luca works on this PC, but it does not use this card. A Luca model needs a card with 16 GB or more. |
+| Card | Memory | Luca works on this PC | A later version uses the card |
+| :--- | :---: | :---: | :---: |
+| **Radeon RX 7900 XTX** | 24 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **Radeon RX 7900 XT** | 20 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **Radeon RX 9070 XT** | 16 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **Radeon RX 9070** | 16 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **Radeon RX 9060 XT** | 16 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **Radeon RX 9060 XT LP** | 16 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **Radeon RX 7900 GRE** | 16 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **Radeon RX 7800 XT** | 16 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **Radeon RX 7700** | 16 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **Radeon RX 7600 XT** | 16 GB | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg)<br>Luca 16 |
+| **Radeon RX 9070 GRE** | 12 GB | ![planned](../icons/planned.svg) | ![no](../icons/no.svg) |
+| **Radeon RX 7700 XT** | 12 GB | ![planned](../icons/planned.svg) | ![no](../icons/no.svg) |
 
 **Another card?** Go by its memory: under 16 GB, Luca works but does not use the card; 16 to 24 GB, Luca 16 is planned; 32 GB or more, Luca 32 is planned.
-
-## What a card adds
-
-| Card with | Luca size | What it adds later |
-| --- | --- | --- |
-| under 16 GB | none | nothing |
-| 16 to 24 GB | Luca 16 | Ask questions about your text files, answered on your own card |
-| 32 GB | Luca 32 | Ask questions about your text files, answered on your own card |
 
 <details>
 <summary><b>See more: the technical tables</b></summary>

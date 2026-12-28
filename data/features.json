@@ -313,7 +313,7 @@
    "know": [
     "Luca is planned to draw its films from pictures: your own, or made from words. It does not turn words into moving film.",
     "The films are wide, not upright. Every film and every made picture says \"Made by AI\".",
-    "Pictures made from words belong to the upgrade Boost Pro. They need the charger, and while Luca makes them you cannot ask it about your texts.",
+    "Pictures made from words belong to the upgrade Boost Pro, which you pay for. They need the charger, and while Luca makes them you cannot ask it about your texts.",
     "We tried the voice by itself on a Mac with 16 GB. We made such pictures on a Mac with 48 GB, not yet with the program that Luca will use. We have no Mac with 8 or 32 GB: those figures are worked out, not tried. With 8 GB, close your browser first."
    ]
   },
@@ -340,7 +340,7 @@
  "pc": {
   "from": "Public preview planned for March 2, 2027",
   "which": "Luca needs Windows 11 and an Intel or AMD processor.",
-  "model": "A later version is planned to use the graphics card, with a Luca model: an AI that runs on your PC itself.",
+  "model": "A later version is planned to use the graphics card, with a Luca model: an AI that runs on your PC itself. Luca 16 and Luca 32 are its sizes.",
   "price": "Every feature is free to start. In the first version for the PC there is nothing to buy.",
   "cards_note": "These are cards for desktop PCs, the present and the earlier generation. In a laptop a card of the same name often has less memory: go by the memory that Windows shows.",
   "features": [

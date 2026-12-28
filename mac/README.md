@@ -4,47 +4,179 @@ Luca is an add-on for VS Code, the free editor from Microsoft. It works beside C
 
 ## If you buy this Mac, this is what is planned for you
 
-| Mac | Chip | Memory | Planned for it |
-| --- | --- | --- | --- |
-| **MacBook Neo** | A18 Pro | 8 GB | The parts that need no Luca model, and guide films with written sentences. |
-| **MacBook Air** | M5 | 16 GB | Answers from your shorter texts, short versions, films with an English voice. |
-|  |  | 24 GB | Answers from your shorter texts, short versions, films with an English voice. More room for your other programs. |
-|  |  | 32 GB | Answers from your texts, films with an English voice, and pictures made from words. |
-| **MacBook Pro** | M6 | 16 GB | Answers from your shorter texts, short versions, films with an English voice. |
-|  |  | 24 GB | Answers from your shorter texts, short versions, films with an English voice. More room for your other programs. |
-|  |  | 32 GB | Answers from your texts, films with an English voice, and pictures made from words. |
-| **MacBook Pro** | M5 Pro | 24 GB | Answers from your shorter texts, short versions, films with an English voice. More room for your other programs. |
-|  |  | 48 GB | Everything in this guide: long texts, pictures, films, small changes, and small jobs with no network. |
-|  |  | 64 GB | Everything in this guide, with more room for your other programs. |
-| **MacBook Pro** | M5 Max | 36 GB | Answers from longer texts, films with an English voice, and pictures made from words. |
-|  |  | 48 GB | Everything in this guide: long texts, pictures, films, small changes, and small jobs with no network. |
-|  |  | 64 GB | Everything in this guide, with more room for your other programs. |
-|  |  | 128 GB | Everything in this guide, with much more room. |
-| **MacBook Pro with PROLED XDR Display** | M5 Pro | 24 GB | Answers from your shorter texts, short versions, films with an English voice. More room for your other programs. |
-|  |  | 48 GB | Everything in this guide: long texts, pictures, films, small changes, and small jobs with no network. |
-|  |  | 64 GB | Everything in this guide, with more room for your other programs. |
-| **MacBook Pro with PROLED XDR Display** | M5 Max | 36 GB | Answers from longer texts, films with an English voice, and pictures made from words. |
-|  |  | 48 GB | Everything in this guide: long texts, pictures, films, small changes, and small jobs with no network. |
-|  |  | 64 GB | Everything in this guide, with more room for your other programs. |
-|  |  | 128 GB | Everything in this guide, with much more room. |
-| **iMac** | M6 | 16 GB | Answers from your shorter texts, short versions, films with an English voice. |
-|  |  | 24 GB | Answers from your shorter texts, short versions, films with an English voice. More room for your other programs. |
-|  |  | 32 GB | Answers from your texts, films with an English voice, and pictures made from words. |
-| **Mac mini** | M6 | 16 GB | Answers from your shorter texts, short versions, films with an English voice. |
-|  |  | 24 GB | Answers from your shorter texts, short versions, films with an English voice. More room for your other programs. |
-|  |  | 32 GB | Answers from your texts, films with an English voice, and pictures made from words. |
-| **Mac mini** | M5 Pro | 24 GB | Answers from your shorter texts, short versions, films with an English voice. More room for your other programs. |
-|  |  | 48 GB | Everything in this guide: long texts, pictures, films, small changes, and small jobs with no network. |
-|  |  | 64 GB | Everything in this guide, with more room for your other programs. |
-| **Mac Studio** | M5 Max | 36 GB | Answers from longer texts, films with an English voice, and pictures made from words. |
-|  |  | 48 GB | Everything in this guide: long texts, pictures, films, small changes, and small jobs with no network. |
-|  |  | 64 GB | Everything in this guide, with more room for your other programs. |
-|  |  | 128 GB | Everything in this guide, with much more room. |
-| **Mac Studio** | M5 Ultra | 96 GB | Everything in this guide, with much more room. |
-|  |  | 256 GB | Everything in this guide. Luca does not use the extra memory today. |
-|  |  | 512 GB | Everything in this guide. Luca does not use the extra memory today. |
+Find your Mac. All its memory sizes stand side by side.
 
-**An older Mac with an Apple chip?** Go by its memory. By our sums an older Apple chip does the same and takes longer. We have not tested one.
+![check](../icons/planned.svg) planned &nbsp; ![filled check](../icons/tested.svg) tested on this very Mac &nbsp; ![cross](../icons/no.svg) not with this memory
+
+### MacBook Neo with A18 Pro
+
+| What you want to do | 8 GB<br>no Luca model |
+| :--- | :---: |
+| See how much of your Claude plan is left | ![planned](../icons/planned.svg) |
+| Find things in your own files by their words | ![planned](../icons/planned.svg) |
+| Keep your AI helper on one task until it is really done | ![planned](../icons/planned.svg) |
+| Check what Claude Code sends, and stop the passwords, access keys and card numbers it finds | ![planned](../icons/planned.svg) |
+| Keep your files encrypted in one library | ![planned](../icons/planned.svg) |
+| Follow step-by-step guides together with your AI helper | ![planned](../icons/planned.svg) |
+| Make a guide film from your own pictures | ![planned](../icons/planned.svg)<br>written sentences |
+| Ask questions about your text files | ![no](../icons/no.svg) |
+| Get short versions of your texts | ![no](../icons/no.svg) |
+| Find things by what they mean, not only by the word | ![no](../icons/no.svg) |
+| Have English texts read aloud, and give your films an English voice | ![no](../icons/no.svg) |
+| Make pictures from words | ![no](../icons/no.svg) |
+| Let your Mac make small, easy changes itself | ![no](../icons/no.svg) |
+| Keep working on small jobs with no network, with a paid Claude plan | ![no](../icons/no.svg) |
+| Read a letter in your own language, with the original beside it<br><sub>with Apple Intelligence, macOS 26.4 or later</sub> | ![planned](../icons/planned.svg) |
+| Sort a list into kinds, such as bill, question or praise<br><sub>with Apple Intelligence, macOS 26 or later</sub> | ![planned](../icons/planned.svg) |
+| Turn a photo of a table into a real table, then check the numbers<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) |
+| Turn a recording into text<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) |
+| Cut out what stands in front in a picture<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) |
+
+### MacBook Air with M5, MacBook Pro with M6, iMac with M6 and Mac mini with M6
+
+| What you want to do | 16 GB<br>Luca 16 | 24 GB<br>Luca 16 | 32 GB<br>Luca 32 |
+| :--- | :---: | :---: | :---: |
+| See how much of your Claude plan is left | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Find things in your own files by their words | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep your AI helper on one task until it is really done | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Check what Claude Code sends, and stop the passwords, access keys and card numbers it finds | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep your files encrypted in one library | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Follow step-by-step guides together with your AI helper | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Make a guide film from your own pictures | ![planned](../icons/planned.svg)<br>with a voice | ![planned](../icons/planned.svg)<br>with a voice | ![planned](../icons/planned.svg)<br>with a voice |
+| Ask questions about your text files | ![planned](../icons/planned.svg)<br>shorter texts | ![planned](../icons/planned.svg)<br>shorter texts | ![planned](../icons/planned.svg)<br>shorter texts |
+| Get short versions of your texts | ![planned](../icons/planned.svg)<br>shorter texts | ![planned](../icons/planned.svg)<br>shorter texts | ![planned](../icons/planned.svg)<br>shorter texts |
+| Find things by what they mean, not only by the word | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Have English texts read aloud, and give your films an English voice | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Make pictures from words | ![no](../icons/no.svg) | ![no](../icons/no.svg) | ![planned](../icons/planned.svg) |
+| Let your Mac make small, easy changes itself | ![no](../icons/no.svg) | ![no](../icons/no.svg) | ![no](../icons/no.svg) |
+| Keep working on small jobs with no network, with a paid Claude plan | ![no](../icons/no.svg) | ![no](../icons/no.svg) | ![no](../icons/no.svg) |
+| Read a letter in your own language, with the original beside it<br><sub>with Apple Intelligence, macOS 26.4 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Sort a list into kinds, such as bill, question or praise<br><sub>with Apple Intelligence, macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Turn a photo of a table into a real table, then check the numbers<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Turn a recording into text<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Cut out what stands in front in a picture<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+
+### MacBook Pro with M5 Pro
+
+| What you want to do | 24 GB<br>Luca 16 | 48 GB<br>Luca 48 | 64 GB<br>Luca 64 |
+| :--- | :---: | :---: | :---: |
+| See how much of your Claude plan is left | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Find things in your own files by their words | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep your AI helper on one task until it is really done | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Check what Claude Code sends, and stop the passwords, access keys and card numbers it finds | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep your files encrypted in one library | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Follow step-by-step guides together with your AI helper | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Make a guide film from your own pictures | ![planned](../icons/planned.svg)<br>with a voice | ![planned](../icons/planned.svg)<br>with a voice | ![planned](../icons/planned.svg)<br>with a voice |
+| Ask questions about your text files | ![planned](../icons/planned.svg)<br>shorter texts | ![tested](../icons/tested.svg)<br>long texts, tested | ![planned](../icons/planned.svg)<br>long texts |
+| Get short versions of your texts | ![planned](../icons/planned.svg)<br>shorter texts | ![planned](../icons/planned.svg)<br>long texts | ![planned](../icons/planned.svg)<br>long texts |
+| Find things by what they mean, not only by the word | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Have English texts read aloud, and give your films an English voice | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Make pictures from words | ![no](../icons/no.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Let your Mac make small, easy changes itself | ![no](../icons/no.svg) | ![tested](../icons/tested.svg)<br>tested | ![planned](../icons/planned.svg) |
+| Keep working on small jobs with no network, with a paid Claude plan | ![no](../icons/no.svg) | ![tested](../icons/tested.svg)<br>tested | ![planned](../icons/planned.svg) |
+| Read a letter in your own language, with the original beside it<br><sub>with Apple Intelligence, macOS 26.4 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Sort a list into kinds, such as bill, question or praise<br><sub>with Apple Intelligence, macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Turn a photo of a table into a real table, then check the numbers<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Turn a recording into text<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Cut out what stands in front in a picture<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+
+### MacBook Pro with M5 Max, MacBook Pro with PROLED XDR Display with M5 Max and Mac Studio with M5 Max
+
+| What you want to do | 36 GB<br>Luca 32 | 48 GB<br>Luca 48 | 64 GB<br>Luca 64 | 128 GB<br>Luca 128 |
+| :--- | :---: | :---: | :---: | :---: |
+| See how much of your Claude plan is left | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Find things in your own files by their words | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep your AI helper on one task until it is really done | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Check what Claude Code sends, and stop the passwords, access keys and card numbers it finds | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep your files encrypted in one library | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Follow step-by-step guides together with your AI helper | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Make a guide film from your own pictures | ![planned](../icons/planned.svg)<br>with a voice | ![planned](../icons/planned.svg)<br>with a voice | ![planned](../icons/planned.svg)<br>with a voice | ![planned](../icons/planned.svg)<br>with a voice |
+| Ask questions about your text files | ![planned](../icons/planned.svg)<br>shorter texts | ![planned](../icons/planned.svg)<br>long texts | ![planned](../icons/planned.svg)<br>long texts | ![planned](../icons/planned.svg)<br>long texts |
+| Get short versions of your texts | ![planned](../icons/planned.svg)<br>shorter texts | ![planned](../icons/planned.svg)<br>long texts | ![planned](../icons/planned.svg)<br>long texts | ![planned](../icons/planned.svg)<br>long texts |
+| Find things by what they mean, not only by the word | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Have English texts read aloud, and give your films an English voice | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Make pictures from words | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Let your Mac make small, easy changes itself | ![no](../icons/no.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep working on small jobs with no network, with a paid Claude plan | ![no](../icons/no.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Read a letter in your own language, with the original beside it<br><sub>with Apple Intelligence, macOS 26.4 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Sort a list into kinds, such as bill, question or praise<br><sub>with Apple Intelligence, macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Turn a photo of a table into a real table, then check the numbers<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Turn a recording into text<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Cut out what stands in front in a picture<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+
+### MacBook Pro with PROLED XDR Display with M5 Pro and Mac mini with M5 Pro
+
+| What you want to do | 24 GB<br>Luca 16 | 48 GB<br>Luca 48 | 64 GB<br>Luca 64 |
+| :--- | :---: | :---: | :---: |
+| See how much of your Claude plan is left | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Find things in your own files by their words | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep your AI helper on one task until it is really done | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Check what Claude Code sends, and stop the passwords, access keys and card numbers it finds | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep your files encrypted in one library | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Follow step-by-step guides together with your AI helper | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Make a guide film from your own pictures | ![planned](../icons/planned.svg)<br>with a voice | ![planned](../icons/planned.svg)<br>with a voice | ![planned](../icons/planned.svg)<br>with a voice |
+| Ask questions about your text files | ![planned](../icons/planned.svg)<br>shorter texts | ![planned](../icons/planned.svg)<br>long texts | ![planned](../icons/planned.svg)<br>long texts |
+| Get short versions of your texts | ![planned](../icons/planned.svg)<br>shorter texts | ![planned](../icons/planned.svg)<br>long texts | ![planned](../icons/planned.svg)<br>long texts |
+| Find things by what they mean, not only by the word | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Have English texts read aloud, and give your films an English voice | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Make pictures from words | ![no](../icons/no.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Let your Mac make small, easy changes itself | ![no](../icons/no.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep working on small jobs with no network, with a paid Claude plan | ![no](../icons/no.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Read a letter in your own language, with the original beside it<br><sub>with Apple Intelligence, macOS 26.4 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Sort a list into kinds, such as bill, question or praise<br><sub>with Apple Intelligence, macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Turn a photo of a table into a real table, then check the numbers<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Turn a recording into text<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Cut out what stands in front in a picture<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+
+### Mac Studio with M5 Ultra
+
+| What you want to do | 96 GB<br>Luca 64 | 256 GB<br>Luca 128 | 512 GB<br>Luca 128 |
+| :--- | :---: | :---: | :---: |
+| See how much of your Claude plan is left | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Find things in your own files by their words | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep your AI helper on one task until it is really done | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Check what Claude Code sends, and stop the passwords, access keys and card numbers it finds | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep your files encrypted in one library | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Follow step-by-step guides together with your AI helper | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Make a guide film from your own pictures | ![planned](../icons/planned.svg)<br>with a voice | ![planned](../icons/planned.svg)<br>with a voice | ![planned](../icons/planned.svg)<br>with a voice |
+| Ask questions about your text files | ![planned](../icons/planned.svg)<br>long texts | ![planned](../icons/planned.svg)<br>long texts | ![planned](../icons/planned.svg)<br>long texts |
+| Get short versions of your texts | ![planned](../icons/planned.svg)<br>long texts | ![planned](../icons/planned.svg)<br>long texts | ![planned](../icons/planned.svg)<br>long texts |
+| Find things by what they mean, not only by the word | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Have English texts read aloud, and give your films an English voice | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Make pictures from words | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Let your Mac make small, easy changes itself | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep working on small jobs with no network, with a paid Claude plan | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Read a letter in your own language, with the original beside it<br><sub>with Apple Intelligence, macOS 26.4 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Sort a list into kinds, such as bill, question or praise<br><sub>with Apple Intelligence, macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Turn a photo of a table into a real table, then check the numbers<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Turn a recording into text<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Cut out what stands in front in a picture<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+
+### An older Mac with an Apple chip
+
+| What you want to do | 8 GB<br>no Luca model | 16 to 24 GB<br>Luca 16 | 32 and 36 GB<br>Luca 32 | 48 GB<br>Luca 48 | 64 GB and more<br>Luca 64, Luca 128 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| See how much of your Claude plan is left | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Find things in your own files by their words | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep your AI helper on one task until it is really done | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Check what Claude Code sends, and stop the passwords, access keys and card numbers it finds | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep your files encrypted in one library | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Follow step-by-step guides together with your AI helper | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Make a guide film from your own pictures | ![planned](../icons/planned.svg)<br>written sentences | ![planned](../icons/planned.svg)<br>with a voice | ![planned](../icons/planned.svg)<br>with a voice | ![planned](../icons/planned.svg)<br>with a voice | ![planned](../icons/planned.svg)<br>with a voice |
+| Ask questions about your text files | ![no](../icons/no.svg) | ![planned](../icons/planned.svg)<br>shorter texts | ![planned](../icons/planned.svg)<br>shorter texts | ![planned](../icons/planned.svg)<br>long texts | ![planned](../icons/planned.svg)<br>long texts |
+| Get short versions of your texts | ![no](../icons/no.svg) | ![planned](../icons/planned.svg)<br>shorter texts | ![planned](../icons/planned.svg)<br>shorter texts | ![planned](../icons/planned.svg)<br>long texts | ![planned](../icons/planned.svg)<br>long texts |
+| Find things by what they mean, not only by the word | ![no](../icons/no.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Have English texts read aloud, and give your films an English voice | ![no](../icons/no.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Make pictures from words | ![no](../icons/no.svg) | ![no](../icons/no.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Let your Mac make small, easy changes itself | ![no](../icons/no.svg) | ![no](../icons/no.svg) | ![no](../icons/no.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Keep working on small jobs with no network, with a paid Claude plan | ![no](../icons/no.svg) | ![no](../icons/no.svg) | ![no](../icons/no.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Read a letter in your own language, with the original beside it<br><sub>with Apple Intelligence, macOS 26.4 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Sort a list into kinds, such as bill, question or praise<br><sub>with Apple Intelligence, macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Turn a photo of a table into a real table, then check the numbers<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Turn a recording into text<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+| Cut out what stands in front in a picture<br><sub>macOS 26 or later</sub> | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) | ![planned](../icons/planned.svg) |
+
+By our sums an older Apple chip does the same and takes longer. We have not tested one.
 
 ## Which one should I take?
 
@@ -64,7 +196,7 @@ Luca is not out yet. If you are choosing a Mac now, this is what we plan for:
 
 - Luca is planned to draw its films from pictures: your own, or made from words. It does not turn words into moving film.
 - The films are wide, not upright. Every film and every made picture says "Made by AI".
-- Pictures made from words belong to the upgrade Boost Pro. They need the charger, and while Luca makes them you cannot ask it about your texts.
+- Pictures made from words belong to the upgrade Boost Pro, which you pay for. They need the charger, and while Luca makes them you cannot ask it about your texts.
 - We tried the voice by itself on a Mac with 16 GB. We made such pictures on a Mac with 48 GB, not yet with the program that Luca will use. We have no Mac with 8 or 32 GB: those figures are worked out, not tried. With 8 GB, close your browser first.
 
 ## What is planned for each memory size
@@ -86,31 +218,7 @@ Some of it needs a Luca model: an AI that runs on your Mac itself. It comes in s
 | **256 GB** | Everything in this guide. Luca does not use the extra memory today. |
 | **512 GB** | Everything in this guide. Luca does not use the extra memory today. |
 
-| What you want to do | 8 GB | 16 to 24 GB | 32 and 36 GB | 48 GB | 64 to 512 GB |
-| --- | --- | --- | --- | --- | --- |
-| See how much of your Claude plan is left | Planned | Planned | Planned | Planned | Planned |
-| Find things in your own files by their words | Planned | Planned | Planned | Planned | Planned |
-| Keep your AI helper on one task until it is really done | Planned | Planned | Planned | Planned | Planned |
-| Check what Claude Code sends, and stop the passwords, access keys and card numbers it finds | Planned | Planned | Planned | Planned | Planned |
-| Keep your files encrypted in one library | Planned | Planned | Planned | Planned | Planned |
-| Follow step-by-step guides together with your AI helper | Planned | Planned | Planned | Planned | Planned |
-| Make a guide film from your own pictures | Planned | Planned | Planned | Planned | Planned |
-| Ask questions about your text files (long ones from 48 GB) | - | Planned | Planned | Tested* | Planned |
-| Get short versions of your texts (long ones from 48 GB) | - | Planned | Planned | Planned | Planned |
-| Find things by what they mean, not only by the word | - | Planned | Planned | Planned | Planned |
-| Have English texts read aloud, and give your films an English voice | - | Planned | Planned | Planned | Planned |
-| Make pictures from words | - | - | Planned | Planned | Planned |
-| Let your Mac make small, easy changes itself | - | - | - | Tested* | Planned |
-| Keep working on small jobs with no network, with a paid Claude plan | - | - | - | Tested* | Planned |
-| Read a letter in your own language, with the original beside it | Planned | Planned | Planned | Planned | Planned |
-| Sort a list into kinds, such as bill, question or praise | Planned | Planned | Planned | Planned | Planned |
-| Turn a photo of a table into a real table, then check the numbers | Planned | Planned | Planned | Planned | Planned |
-| Turn a recording into text | Planned | Planned | Planned | Planned | Planned |
-| Cut out what stands in front in a picture | Planned | Planned | Planned | Planned | Planned |
-
-\* Tested on one computer: the MacBook Pro with M5 Pro and 48 GB. On other Macs with 48 GB it is planned.
-
-- **Tested**: It ran and was measured in our own tests on this very computer. The last tests before the release are still to come.
+- **Tested**: It ran and was measured in our own tests on this very computer. The last tests before the release are still to come. So far that is one Mac: the MacBook Pro with M5 Pro and 48 GB.
 - **Planned**: It is in the plan, and it opens only after its test has passed. Where we do not have that Mac, we test on another one. Plans can change.
 
 Every feature is free to start. An upgrade is $5 a month, and all upgrades together never cost more than $15 a month. Pictures made from words, and small changes by your Mac itself, need the upgrade Boost Pro.
