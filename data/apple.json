@@ -1,0 +1,56 @@
+{
+ "updated": "2026-12-28",
+ "part": "Boost",
+ "title": "Together with Apple Intelligence",
+ "intro": "Your Mac brings Apple Intelligence and other tools of its own. Luca is planned to work with them, as an add-on for small jobs.",
+ "features": [
+  {
+   "id": "letter",
+   "name": "Read a letter in your own language, with the original beside it",
+   "by": "apple-intelligence",
+   "os": "macOS 26.4 or later",
+   "needs": "Apple Intelligence, ready in your language. The text stays on your Mac. A saying can come out as its opposite, so read the original where it matters. Not for contracts or technical texts."
+  },
+  {
+   "id": "sort",
+   "name": "Sort a list into kinds, such as bill, question or praise",
+   "by": "apple-intelligence",
+   "os": "macOS 26 or later",
+   "needs": "Apple Intelligence, ready in your language. Look at the result before you use it."
+  },
+  {
+   "id": "scan",
+   "name": "Turn a photo of a table into a real table, then check the numbers",
+   "by": "macos",
+   "os": "macOS 26 or later",
+   "needs": "Clear print. A wrong number can look right, and crossed-out numbers are not always seen."
+  },
+  {
+   "id": "record",
+   "name": "Turn a recording into text",
+   "by": "macos",
+   "os": "macOS 26 or later",
+   "needs": "Ten languages, some with one download from Apple. The sound is not sent anywhere."
+  },
+  {
+   "id": "cutout",
+   "name": "Cut out what stands in front in a picture",
+   "by": "macos",
+   "os": "macOS 26 or later",
+   "needs": "No download."
+  }
+ ],
+ "devices": {
+  "macs": "Every Mac in this guide has Apple Intelligence.",
+  "iphones": "Every iPhone in this list has it.",
+  "ipads": "Every iPad in this list has it but the iPad with the A16 chip.",
+  "without": [
+   "ipad"
+  ],
+  "storage": "By Apple's figures for macOS 27, Apple Intelligence itself takes up to 8 GB of storage, and up to 14 GB on a Mac with M3 or later and 12 GB of memory or more.",
+  "own": "There it comes from Apple alone, and Luca has no part in it.",
+  "source": "https://support.apple.com/en-us/121115",
+  "read_on": "2026-12-27"
+ },
+ "fine": "Apple Intelligence is a trademark of Apple Inc. Mac, macOS, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions."
+}

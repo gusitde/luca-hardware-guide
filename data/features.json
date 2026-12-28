@@ -1,0 +1,468 @@
+{
+ "updated": "2026-12-28",
+ "product": "Luca Edge Worker, Personal Edition",
+ "what": "Luca is an add-on for VS Code, the free editor from Microsoft. It works beside Claude Code, the AI helper from Anthropic.",
+ "marks": {
+  "tested": "It ran and was measured in our own tests on this very computer. The last tests before the release are still to come.",
+  "planned": {
+   "mac": "It is in the plan, and it opens only after its test has passed. Where we do not have that Mac, we test on another one. Plans can change.",
+   "pc": "It is in the plan, and it opens only after it has passed its own test on a real PC. Plans can change."
+  }
+ },
+ "preview": "The preview is not out yet. It may have faults, and not every feature is there from the first day.",
+ "mac": {
+  "from": "Public preview planned for February 2, 2027",
+  "which": "It is for Macs with an Apple chip.",
+  "intel": "Macs with an Intel chip are not part of the public preview.",
+  "model": "Some of it needs a Luca model: an AI that runs on your Mac itself. It comes in sizes: Luca 16 is for a Mac with 16 to 24 GB of memory. Luca picks the one that fits.",
+  "free_note": "Free memory is an estimate, wrong by one or two GB either way: a normal day with macOS, VS Code, one chat and a small browser, and a busy day with many windows. With 8 GB it counts no browser. It does not count what Claude Code starts while it works, such as tests. The free memory was read on one Mac only, with 48 GB; the other figures are added up. Memory is counted as About This Mac counts it. How many tokens a page has depends on the page and the language.",
+  "download": "A Luca model is a download too: about 3 GB for Luca 16, about 17 to 18 GB for Luca 32 and larger. Luca leaves 5 GB of your storage free.",
+  "not_passed": "With 16 to 24 GB an answer from a text can take minutes, and no length of text has passed its test there yet.",
+  "server": "For the parts with a Luca model your Mac also needs the Luca model server, the program that runs the model.",
+  "price": "Every feature is free to start. An upgrade is $5 a month, and all upgrades together never cost more than $15 a month. Pictures made from words, and small changes by your Mac itself, need the upgrade Boost Pro.",
+  "tested_on": {
+   "id": "macbook-pro-m5-pro",
+   "gb": 48,
+   "name": "MacBook Pro with M5 Pro and 48 GB"
+  },
+  "older": {
+   "id": "older",
+   "name": "An older Mac",
+   "chip": "with an Apple chip",
+   "memory_gb": [
+    8,
+    16,
+    18,
+    24,
+    32,
+    36,
+    48,
+    64,
+    96,
+    128
+   ],
+   "note": "By our sums an older Apple chip does the same and takes longer. We have not tested one."
+  },
+  "features": [
+   {
+    "id": "meter",
+    "name": "See how much of your Claude plan is left",
+    "part": "Boost",
+    "gb": 8,
+    "needs": "No Luca model."
+   },
+   {
+    "id": "words",
+    "name": "Find things in your own files by their words",
+    "part": "Boost",
+    "gb": 8,
+    "needs": "No Luca model."
+   },
+   {
+    "id": "matter",
+    "name": "Keep your AI helper on one task until it is really done",
+    "part": "On Matter",
+    "gb": 8,
+    "needs": "No Luca model."
+   },
+   {
+    "id": "leak",
+    "name": "Check what Claude Code sends, and stop the passwords, access keys and card numbers it finds",
+    "part": "Stop Leak",
+    "gb": 8,
+    "needs": "No Luca model. No check finds everything."
+   },
+   {
+    "id": "docs",
+    "name": "Keep your files encrypted in one library",
+    "part": "Docs",
+    "gb": 8,
+    "needs": "No Luca model."
+   },
+   {
+    "id": "couda",
+    "name": "Follow step-by-step guides together with your AI helper",
+    "part": "Couda",
+    "gb": 8,
+    "needs": "No Luca model."
+   },
+   {
+    "id": "film",
+    "name": "Make a guide film from your own pictures",
+    "part": "Videos",
+    "gb": 8,
+    "needs": "With 8 GB the film has written sentences; close your browser first. From 16 GB on an English voice speaks. A film in another language gets written sentences."
+   },
+   {
+    "id": "answer",
+    "name": "Ask questions about your text files",
+    "part": "Boost",
+    "gb": 16,
+    "needs": "A Luca model. How long a text may be stands in the table of the memory sizes.",
+    "tested": true,
+    "long": 48
+   },
+   {
+    "id": "sum",
+    "name": "Get short versions of your texts",
+    "part": "Boost",
+    "gb": 16,
+    "needs": "A Luca model. How long a text may be stands in the table of the memory sizes.",
+    "long": 48
+   },
+   {
+    "id": "meaning",
+    "name": "Find things by what they mean, not only by the word",
+    "part": "Boost",
+    "gb": 16,
+    "needs": "A small helper. We count with about 0.8 GB of memory while it works."
+   },
+   {
+    "id": "voice",
+    "name": "Have English texts read aloud, and give your films an English voice",
+    "part": "Videos",
+    "gb": 16,
+    "needs": "An English voice, about 0.35 GB to download. In the first version Luca speaks English only."
+   },
+   {
+    "id": "picture",
+    "name": "Make pictures from words",
+    "part": "Boost Pro, an upgrade",
+    "gb": 32,
+    "needs": "A picture model, about 9.5 GB to download. We count with 8 to 17 GB of memory while it works, and the program that will do it is not measured yet. The Mac has to be on its charger."
+   },
+   {
+    "id": "change",
+    "name": "Let your Mac make small, easy changes itself",
+    "part": "Boost Pro, an upgrade",
+    "gb": 48,
+    "needs": "Luca 48 or larger.",
+    "tested": true
+   },
+   {
+    "id": "air",
+    "name": "Keep working on small jobs with no network, with a paid Claude plan",
+    "part": "Airplane Mode, free for one hour at a time",
+    "gb": 48,
+    "needs": "Luca 48 or larger, and a paid Claude plan. Without a break it is an upgrade.",
+    "tested": true
+   }
+  ],
+  "sizes": [
+   {
+    "basis": "worked out, not tried",
+    "gb": 8,
+    "luca": null,
+    "free": 1,
+    "busy": 0,
+    "load": null,
+    "text": null,
+    "pages": null,
+    "short": "The parts that need no Luca model, and guide films with written sentences.",
+    "say": "The parts that need no Luca model work here. For answers from your texts you need 16 GB or more."
+   },
+   {
+    "basis": "the voice tried on one Mac, the rest worked out",
+    "gb": 16,
+    "luca": "Luca 16",
+    "free": 6,
+    "busy": 2,
+    "load": "about 3 GB",
+    "text": 4000,
+    "pages": 8,
+    "short": "Answers from your shorter texts, short versions, films with an English voice.",
+    "say": "A good start. An answer from a text can take minutes, not seconds. If your web browser has many pages open, close it while Luca reads."
+   },
+   {
+    "basis": "worked out, not tried",
+    "gb": 18,
+    "luca": "Luca 16",
+    "free": 8,
+    "busy": 4,
+    "load": "about 3 GB",
+    "text": 4000,
+    "pages": 8,
+    "short": "Answers from your shorter texts, short versions, films with an English voice.",
+    "say": "A good start, with a little more room than 16 GB."
+   },
+   {
+    "basis": "worked out, not tried",
+    "gb": 24,
+    "luca": "Luca 16",
+    "free": 14,
+    "busy": 10,
+    "load": "about 3 GB",
+    "text": 4000,
+    "pages": 8,
+    "short": "Answers from your shorter texts, short versions, films with an English voice. More room for your other programs.",
+    "say": "It does the same as 16 GB, with more room for your other programs."
+   },
+   {
+    "basis": "worked out, not tried",
+    "gb": 32,
+    "luca": "Luca 32",
+    "free": 21,
+    "busy": 16,
+    "load": "about 17 to 18 GB",
+    "text": 6300,
+    "pages": null,
+    "short": "Answers from your texts, films with an English voice, and pictures made from words.",
+    "say": "Pictures are planned from here on. For answers from texts the memory is just enough: on a busy day close your browser first. Luca makes pictures or answers questions, not both at once."
+   },
+   {
+    "basis": "worked out, not tried",
+    "gb": 36,
+    "luca": "Luca 32",
+    "free": 25,
+    "busy": 20,
+    "load": "about 17 to 18 GB",
+    "text": 10000,
+    "pages": null,
+    "short": "Answers from longer texts, films with an English voice, and pictures made from words.",
+    "say": "Pictures, and more room for longer texts than 32 GB. Luca makes pictures or answers questions, not both at once."
+   },
+   {
+    "basis": "measured on one Mac",
+    "gb": 48,
+    "luca": "Luca 48",
+    "free": 36,
+    "busy": 32,
+    "load": "about 17 to 18 GB",
+    "text": 24000,
+    "pages": 30,
+    "short": "Everything in this guide: long texts, pictures, films, small changes, and small jobs with no network.",
+    "say": "Everything in this guide. This is the size we build and test on."
+   },
+   {
+    "basis": "worked out, not tried",
+    "gb": 64,
+    "luca": "Luca 64",
+    "free": 51,
+    "busy": 47,
+    "load": "about 17 to 18 GB",
+    "text": 24000,
+    "pages": 30,
+    "short": "Everything in this guide, with more room for your other programs.",
+    "say": "Everything in this guide, with more room for your other programs."
+   },
+   {
+    "basis": "worked out, not tried",
+    "gb": 96,
+    "luca": "Luca 64",
+    "free": 77,
+    "busy": 77,
+    "load": "about 17 to 18 GB",
+    "text": 24000,
+    "pages": 30,
+    "short": "Everything in this guide, with much more room.",
+    "say": "Everything in this guide. The extra memory adds room, not features."
+   },
+   {
+    "basis": "worked out, not tried",
+    "gb": 128,
+    "luca": "Luca 128",
+    "free": 107,
+    "busy": 107,
+    "load": "about 17 to 18 GB",
+    "text": 24000,
+    "pages": 30,
+    "short": "Everything in this guide, with much more room.",
+    "say": "Everything in this guide. The extra memory adds room, not features."
+   },
+   {
+    "basis": "worked out, not tried",
+    "gb": 256,
+    "luca": "Luca 128",
+    "free": null,
+    "busy": null,
+    "load": "about 17 to 18 GB",
+    "text": 24000,
+    "pages": 30,
+    "short": "Everything in this guide. Luca does not use the extra memory today.",
+    "say": "Everything in this guide. Luca does not use the extra memory today."
+   },
+   {
+    "basis": "worked out, not tried",
+    "gb": 512,
+    "luca": "Luca 128",
+    "free": null,
+    "busy": null,
+    "load": "about 17 to 18 GB",
+    "text": 24000,
+    "pages": 30,
+    "short": "Everything in this guide. Luca does not use the extra memory today.",
+    "say": "Everything in this guide. Luca does not use the extra memory today."
+   }
+  ],
+  "films": {
+   "title": "Is it enough for films?",
+   "rows": [
+    [
+     "A guide film from your own pictures, with written sentences",
+     8
+    ],
+    [
+     "The same film with an English voice",
+     16
+    ],
+    [
+     "The same film with pictures made from words",
+     32
+    ]
+   ],
+   "know": [
+    "Luca is planned to draw its films from pictures: your own, or made from words. It does not turn words into moving film.",
+    "The films are wide, not upright. Every film and every made picture says \"Made by AI\".",
+    "Pictures made from words belong to the upgrade Boost Pro. They need the charger, and while Luca makes them you cannot ask it about your texts.",
+    "We tried the voice by itself on a Mac with 16 GB. We made such pictures on a Mac with 48 GB, not yet with the program that Luca will use. We have no Mac with 8 or 32 GB: those figures are worked out, not tried. With 8 GB, close your browser first."
+   ]
+  },
+  "advice_first": "Luca is not out yet. If you are choosing a Mac now, this is what we plan for:",
+  "advice": [
+   {
+    "when": "To begin",
+    "gb": 16,
+    "what": "16 GB. An answer from a text can take minutes there."
+   },
+   {
+    "when": "With pictures made from words",
+    "gb": 32,
+    "what": "32 GB. We have not tried it on that size yet."
+   },
+   {
+    "when": "Everything in this guide",
+    "gb": 48,
+    "what": "48 GB. More memory gives more room, but no further feature today."
+   }
+  ],
+  "phones": "Luca Edge Worker is an add-on for VS Code on a Mac. It does not run on an iPhone or iPad."
+ },
+ "pc": {
+  "from": "Public preview planned for March 2, 2027",
+  "which": "Luca needs Windows 11 and an Intel or AMD processor.",
+  "model": "A later version is planned to use the graphics card, with a Luca model: an AI that runs on your PC itself.",
+  "price": "Every feature is free to start. In the first version for the PC there is nothing to buy.",
+  "cards_note": "These are cards for desktop PCs, the present and the earlier generation. In a laptop a card of the same name often has less memory: go by the memory that Windows shows.",
+  "features": [
+   {
+    "id": "meter",
+    "name": "See how much of your Claude plan is left",
+    "part": "Boost",
+    "ram": 8,
+    "needs": "No graphics card."
+   },
+   {
+    "id": "words",
+    "name": "Find things in your own files by their words",
+    "part": "Boost",
+    "ram": 8,
+    "needs": "No graphics card."
+   },
+   {
+    "id": "matter",
+    "name": "Keep your AI helper on one task until it is really done",
+    "part": "On Matter",
+    "ram": 8,
+    "needs": "No graphics card."
+   },
+   {
+    "id": "docs",
+    "name": "Keep your files encrypted in one library",
+    "part": "Docs",
+    "ram": 8,
+    "needs": "No graphics card."
+   },
+   {
+    "id": "couda",
+    "name": "Follow step-by-step guides together with your AI helper",
+    "part": "Couda",
+    "ram": 8,
+    "needs": "No graphics card."
+   },
+   {
+    "id": "meaning",
+    "name": "Find things by what they mean, not only by the word",
+    "part": "Boost",
+    "ram": 16,
+    "needs": "No graphics card. The processor does it."
+   },
+   {
+    "id": "sum",
+    "name": "Get a short version of one text, up to four pages",
+    "part": "Boost",
+    "ram": 16,
+    "later": "in an update after the first version",
+    "needs": "No graphics card. The processor does it."
+   }
+  ],
+  "cards": [
+   {
+    "gb": 0,
+    "luca": null,
+    "say": "Luca works on this PC, but it does not use this card. A Luca model needs a card with 16 GB or more.",
+    "adds": []
+   },
+   {
+    "gb": 16,
+    "luca": "Luca 16",
+    "say": "Luca works on this PC. A later version is planned to use this card, with Luca 16.",
+    "adds": [
+     "Ask questions about your text files, answered on your own card"
+    ]
+   },
+   {
+    "gb": 32,
+    "luca": "Luca 32",
+    "say": "Luca works on this PC. A later version is planned to use this card, with Luca 32.",
+    "adds": [
+     "Ask questions about your text files, answered on your own card"
+    ]
+   }
+  ],
+  "other": [
+   {
+    "id": "none",
+    "name": "No card",
+    "size": "",
+    "memory_gb": 0,
+    "title": "A PC without a graphics card",
+    "say": "Luca works without a graphics card."
+   },
+   {
+    "id": "other-0",
+    "name": "Another card",
+    "size": "under 16 GB",
+    "memory_gb": 0,
+    "title": "A PC with another card, under 16 GB"
+   },
+   {
+    "id": "other-16",
+    "name": "Another card",
+    "size": "16 to 24 GB",
+    "memory_gb": 16,
+    "title": "A PC with another card, 16 to 24 GB"
+   },
+   {
+    "id": "other-32",
+    "name": "Another card",
+    "size": "32 GB or more",
+    "memory_gb": 32,
+    "title": "A PC with another card, 32 GB or more"
+   }
+  ],
+  "advice": [
+   {
+    "when": "You have no graphics card",
+    "what": "Luca works without one. Windows 11 and 16 GB of memory in the PC are enough for all of the first version."
+   },
+   {
+    "when": "You think of buying one for Luca",
+    "what": "Do not buy one for Luca today. The first version does not use it, and we have not tested any card yet."
+   },
+   {
+    "when": "You buy one anyway",
+    "what": "Choose a card with 16 GB of its own memory or more. A later version is planned to use it. It has no day yet."
+   }
+  ]
+ }
+}

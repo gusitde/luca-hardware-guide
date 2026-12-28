@@ -1,0 +1,505 @@
+{
+ "read_on": "2026-12-27",
+ "macs": [
+  {
+   "id": "macbook-neo",
+   "name": "MacBook Neo",
+   "family": "MacBook Neo",
+   "screen": "13 inch",
+   "chip": "A18 Pro",
+   "memory_gb": [
+    8
+   ],
+   "source": "https://www.apple.com/macbook-neo/specs/"
+  },
+  {
+   "id": "macbook-air",
+   "name": "MacBook Air",
+   "family": "MacBook Air",
+   "screen": "13 and 15 inch",
+   "chip": "M5",
+   "memory_gb": [
+    16,
+    24,
+    32
+   ],
+   "source": "https://www.apple.com/macbook-air/specs/"
+  },
+  {
+   "id": "macbook-pro-m6",
+   "name": "MacBook Pro",
+   "family": "MacBook Pro",
+   "screen": "14 inch",
+   "chip": "M6",
+   "memory_gb": [
+    16,
+    24,
+    32
+   ],
+   "source": "https://www.apple.com/macbook-pro/specs/"
+  },
+  {
+   "id": "macbook-pro-m5-pro",
+   "name": "MacBook Pro",
+   "family": "MacBook Pro",
+   "screen": "14 and 16 inch",
+   "chip": "M5 Pro",
+   "memory_gb": [
+    24,
+    48,
+    64
+   ],
+   "memory_note": "64 GB needs the 18-core CPU / 20-core GPU M5 Pro. The 16 inch comes only with that variant.",
+   "source": "https://www.apple.com/macbook-pro/specs/"
+  },
+  {
+   "id": "macbook-pro-m5-max",
+   "name": "MacBook Pro",
+   "family": "MacBook Pro",
+   "screen": "14 and 16 inch",
+   "chip": "M5 Max",
+   "memory_gb": [
+    36,
+    48,
+    64,
+    128
+   ],
+   "memory_note": "36 GB only with the 32-core GPU; 48, 64 and 128 GB need the 40-core GPU.",
+   "source": "https://www.apple.com/macbook-pro/specs/"
+  },
+  {
+   "id": "macbook-pro-proled-m5-pro",
+   "name": "MacBook Pro with PROLED XDR Display",
+   "family": "MacBook Pro",
+   "screen": "14 and 16 inch",
+   "chip": "M5 Pro",
+   "memory_gb": [
+    24,
+    48,
+    64
+   ],
+   "memory_note": "64 GB needs the M5 Pro with 20-core GPU.",
+   "source": "https://www.apple.com/mac/compare/"
+  },
+  {
+   "id": "macbook-pro-proled-m5-max",
+   "name": "MacBook Pro with PROLED XDR Display",
+   "family": "MacBook Pro",
+   "screen": "14 and 16 inch",
+   "chip": "M5 Max",
+   "memory_gb": [
+    36,
+    48,
+    64,
+    128
+   ],
+   "memory_note": "36 GB only with the 32-core GPU; 48, 64 and 128 GB need the 40-core GPU.",
+   "source": "https://www.apple.com/mac/compare/"
+  },
+  {
+   "id": "imac",
+   "name": "iMac",
+   "family": "iMac",
+   "screen": "24 inch",
+   "chip": "M6",
+   "memory_gb": [
+    16,
+    24,
+    32
+   ],
+   "memory_note": "32 GB needs the 12-core CPU / 12-core GPU M6.",
+   "source": "https://www.apple.com/imac/specs/"
+  },
+  {
+   "id": "mac-mini-m6",
+   "name": "Mac mini",
+   "family": "Mac mini",
+   "chip": "M6",
+   "memory_gb": [
+    16,
+    24,
+    32
+   ],
+   "source": "https://www.apple.com/mac-mini/specs/"
+  },
+  {
+   "id": "mac-mini-m5-pro",
+   "name": "Mac mini",
+   "family": "Mac mini",
+   "chip": "M5 Pro",
+   "memory_gb": [
+    24,
+    48,
+    64
+   ],
+   "source": "https://www.apple.com/mac-mini/specs/"
+  },
+  {
+   "id": "mac-studio-m5-max",
+   "name": "Mac Studio",
+   "family": "Mac Studio",
+   "chip": "M5 Max",
+   "memory_gb": [
+    36,
+    48,
+    64,
+    128
+   ],
+   "memory_note": "36 GB only with the 32-core GPU; 48, 64 and 128 GB need the 40-core GPU.",
+   "source": "https://www.apple.com/mac-studio/specs/"
+  },
+  {
+   "id": "mac-studio-m5-ultra",
+   "name": "Mac Studio",
+   "family": "Mac Studio",
+   "chip": "M5 Ultra",
+   "memory_gb": [
+    96,
+    256,
+    512
+   ],
+   "memory_note": "96 GB is the base. 512 GB needs the 36-core CPU / 80-core GPU M5 Ultra.",
+   "source": "https://www.apple.com/mac-studio/specs/"
+  }
+ ],
+ "iphones": [
+  {
+   "id": "iphone-duo",
+   "name": "iPhone Duo",
+   "chip": "A20 Pro",
+   "source": "https://www.apple.com/iphone/compare/"
+  },
+  {
+   "id": "iphone-18-pro-max",
+   "name": "iPhone 18 Pro Max",
+   "chip": "A20 Pro",
+   "source": "https://www.apple.com/iphone/compare/"
+  },
+  {
+   "id": "iphone-18-pro",
+   "name": "iPhone 18 Pro",
+   "chip": "A20 Pro",
+   "source": "https://www.apple.com/iphone/compare/"
+  },
+  {
+   "id": "iphone-air",
+   "name": "iPhone Air",
+   "chip": "A19 Pro",
+   "source": "https://www.apple.com/iphone/compare/"
+  },
+  {
+   "id": "iphone-17",
+   "name": "iPhone 17",
+   "chip": "A19",
+   "source": "https://www.apple.com/iphone/compare/"
+  },
+  {
+   "id": "iphone-17e",
+   "name": "iPhone 17e",
+   "chip": "A19",
+   "source": "https://www.apple.com/iphone/compare/"
+  },
+  {
+   "id": "iphone-16",
+   "name": "iPhone 16",
+   "chip": "A18",
+   "source": "https://www.apple.com/iphone/compare/"
+  }
+ ],
+ "ipads": [
+  {
+   "id": "ipad-pro-13",
+   "name": "iPad Pro 13-inch",
+   "chip": "M5",
+   "source": "https://www.apple.com/ipad/compare/"
+  },
+  {
+   "id": "ipad-pro-11",
+   "name": "iPad Pro 11-inch",
+   "chip": "M5",
+   "source": "https://www.apple.com/ipad/compare/"
+  },
+  {
+   "id": "ipad-air-13",
+   "name": "iPad Air 13-inch",
+   "chip": "M4",
+   "source": "https://www.apple.com/ipad/compare/"
+  },
+  {
+   "id": "ipad-air-11",
+   "name": "iPad Air 11-inch",
+   "chip": "M4",
+   "source": "https://www.apple.com/ipad/compare/"
+  },
+  {
+   "id": "ipad",
+   "name": "iPad",
+   "chip": "A16",
+   "source": "https://www.apple.com/ipad/compare/"
+  },
+  {
+   "id": "ipad-mini",
+   "name": "iPad mini",
+   "chip": "A20 Pro",
+   "source": "https://www.apple.com/ipad/compare/"
+  }
+ ],
+ "nvidia": [
+  {
+   "id": "rtx-5090",
+   "name": "GeForce RTX 5090",
+   "memory_gb": 32,
+   "memory_type": "GDDR7",
+   "bandwidth_gb_s": 1792,
+   "generation": "RTX 50, Blackwell",
+   "sale": "current",
+   "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+  },
+  {
+   "id": "rtx-5080",
+   "name": "GeForce RTX 5080",
+   "memory_gb": 16,
+   "memory_type": "GDDR7",
+   "bandwidth_gb_s": 960,
+   "generation": "RTX 50, Blackwell",
+   "sale": "current",
+   "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+  },
+  {
+   "id": "rtx-5070-ti",
+   "name": "GeForce RTX 5070 Ti",
+   "memory_gb": 16,
+   "memory_type": "GDDR7",
+   "bandwidth_gb_s": 896,
+   "generation": "RTX 50, Blackwell",
+   "sale": "current",
+   "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+  },
+  {
+   "id": "rtx-5070",
+   "name": "GeForce RTX 5070",
+   "memory_gb": 12,
+   "memory_type": "GDDR7",
+   "bandwidth_gb_s": 672,
+   "generation": "RTX 50, Blackwell",
+   "sale": "current",
+   "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+  },
+  {
+   "id": "rtx-5060-ti-16gb",
+   "name": "GeForce RTX 5060 Ti 16 GB",
+   "memory_gb": 16,
+   "memory_type": "GDDR7",
+   "bandwidth_gb_s": 448,
+   "generation": "RTX 50, Blackwell",
+   "sale": "current",
+   "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+  },
+  {
+   "id": "rtx-4090",
+   "name": "GeForce RTX 4090",
+   "memory_gb": 24,
+   "memory_type": "GDDR6X",
+   "bandwidth_gb_s": 1008,
+   "bandwidth_source": "https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf",
+   "generation": "RTX 40, Ada Lovelace",
+   "sale": "earlier generation",
+   "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+  },
+  {
+   "id": "rtx-4080-super",
+   "name": "GeForce RTX 4080 SUPER",
+   "memory_gb": 16,
+   "memory_type": "GDDR6X",
+   "generation": "RTX 40, Ada Lovelace",
+   "sale": "earlier generation",
+   "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+  },
+  {
+   "id": "rtx-4080",
+   "name": "GeForce RTX 4080",
+   "memory_gb": 16,
+   "memory_type": "GDDR6X",
+   "bandwidth_gb_s": 716.8,
+   "bandwidth_source": "https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf",
+   "generation": "RTX 40, Ada Lovelace",
+   "sale": "earlier generation",
+   "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+  },
+  {
+   "id": "rtx-4070-ti-super",
+   "name": "GeForce RTX 4070 Ti SUPER",
+   "memory_gb": 16,
+   "memory_type": "GDDR6X",
+   "bandwidth_gb_s": 672,
+   "bandwidth_source": "https://nvidianews.nvidia.com/news/geforce-rtx-40-super-series",
+   "generation": "RTX 40, Ada Lovelace",
+   "sale": "earlier generation",
+   "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+  },
+  {
+   "id": "rtx-4070-ti",
+   "name": "GeForce RTX 4070 Ti",
+   "memory_gb": 12,
+   "memory_type": "GDDR6X",
+   "bandwidth_gb_s": 504,
+   "bandwidth_source": "https://images.nvidia.com/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf",
+   "generation": "RTX 40, Ada Lovelace",
+   "sale": "earlier generation",
+   "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+  },
+  {
+   "id": "rtx-4070-super",
+   "name": "GeForce RTX 4070 SUPER",
+   "memory_gb": 12,
+   "memory_type": "GDDR6X",
+   "generation": "RTX 40, Ada Lovelace",
+   "sale": "earlier generation",
+   "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+  },
+  {
+   "id": "rtx-4070",
+   "name": "GeForce RTX 4070",
+   "memory_gb": 12,
+   "memory_type": "GDDR6X or GDDR6",
+   "bandwidth_gb_s": 504,
+   "bandwidth_source": "https://images.nvidia.com/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf",
+   "generation": "RTX 40, Ada Lovelace",
+   "sale": "earlier generation",
+   "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+  },
+  {
+   "id": "rtx-4060-ti-16gb",
+   "name": "GeForce RTX 4060 Ti 16 GB",
+   "memory_gb": 16,
+   "memory_type": "GDDR6",
+   "bandwidth_gb_s": 288,
+   "bandwidth_source": "https://www.nvidia.com/en-us/geforce/news/rtx-40-series-vram-video-memory-explained/",
+   "generation": "RTX 40, Ada Lovelace",
+   "sale": "earlier generation",
+   "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+  }
+ ],
+ "amd": [
+  {
+   "id": "rx-9070xt",
+   "name": "Radeon RX 9070 XT",
+   "memory_gb": 16,
+   "memory_type": "GDDR6",
+   "bandwidth_gb_s": 640,
+   "generation": "RX 9000, RDNA 4",
+   "sale": "current",
+   "source": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html"
+  },
+  {
+   "id": "rx-9070",
+   "name": "Radeon RX 9070",
+   "memory_gb": 16,
+   "memory_type": "GDDR6",
+   "bandwidth_gb_s": 640,
+   "generation": "RX 9000, RDNA 4",
+   "sale": "current",
+   "source": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html"
+  },
+  {
+   "id": "rx-9070-gre",
+   "name": "Radeon RX 9070 GRE",
+   "memory_gb": 12,
+   "memory_type": "GDDR6",
+   "bandwidth_gb_s": 432,
+   "generation": "RX 9000, RDNA 4",
+   "sale": "current",
+   "source": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070-gre.html"
+  },
+  {
+   "id": "rx-9060xt",
+   "name": "Radeon RX 9060 XT 16 GB",
+   "memory_gb": 16,
+   "memory_type": "GDDR6",
+   "bandwidth_gb_s": 320,
+   "generation": "RX 9000, RDNA 4",
+   "sale": "current",
+   "source": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt.html"
+  },
+  {
+   "id": "rx-9060xt-lp",
+   "name": "Radeon RX 9060 XT LP",
+   "memory_gb": 16,
+   "memory_type": "GDDR6",
+   "bandwidth_gb_s": 320,
+   "generation": "RX 9000, RDNA 4",
+   "sale": "current",
+   "source": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt-lp.html"
+  },
+  {
+   "id": "rx-7900xtx",
+   "name": "Radeon RX 7900 XTX",
+   "memory_gb": 24,
+   "memory_type": "GDDR6",
+   "bandwidth_gb_s": 960,
+   "generation": "RX 7000, RDNA 3",
+   "sale": "earlier generation",
+   "source": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xtx.html"
+  },
+  {
+   "id": "rx-7900xt",
+   "name": "Radeon RX 7900 XT",
+   "memory_gb": 20,
+   "memory_type": "GDDR6",
+   "bandwidth_gb_s": 800,
+   "generation": "RX 7000, RDNA 3",
+   "sale": "earlier generation",
+   "source": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xt.html"
+  },
+  {
+   "id": "rx-7900-gre",
+   "name": "Radeon RX 7900 GRE",
+   "memory_gb": 16,
+   "memory_type": "GDDR6",
+   "bandwidth_gb_s": 576,
+   "generation": "RX 7000, RDNA 3",
+   "sale": "earlier generation",
+   "source": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900-gre.html"
+  },
+  {
+   "id": "rx-7800-xt",
+   "name": "Radeon RX 7800 XT",
+   "memory_gb": 16,
+   "memory_type": "GDDR6",
+   "bandwidth_gb_s": 624,
+   "generation": "RX 7000, RDNA 3",
+   "sale": "earlier generation",
+   "source": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html"
+  },
+  {
+   "id": "rx-7700-xt",
+   "name": "Radeon RX 7700 XT",
+   "memory_gb": 12,
+   "memory_type": "GDDR6",
+   "bandwidth_gb_s": 432,
+   "generation": "RX 7000, RDNA 3",
+   "sale": "earlier generation",
+   "source": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7700-xt.html"
+  },
+  {
+   "id": "rx-7700",
+   "name": "Radeon RX 7700",
+   "memory_gb": 16,
+   "memory_type": "GDDR6",
+   "bandwidth_gb_s": 624,
+   "generation": "RX 7000, RDNA 3",
+   "sale": "earlier generation",
+   "source": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7700.html"
+  },
+  {
+   "id": "rx-7600-xt",
+   "name": "Radeon RX 7600 XT",
+   "memory_gb": 16,
+   "memory_type": "GDDR6",
+   "bandwidth_gb_s": 288,
+   "generation": "RX 7000, RDNA 3",
+   "sale": "earlier generation",
+   "source": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600-xt.html"
+  }
+ ]
+}
